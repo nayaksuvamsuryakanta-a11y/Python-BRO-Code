@@ -1,6 +1,9 @@
-temp = 25
-is_raining = True
-if temp > 35 or temp < 0 or is_raining:
-    print("the outdoor event is cancelled")
-else:
-    print("the outdoor event is still scheduled")
+temp = 30
+is_sunny = True
+if temp >= 28 and is_sunny:
+    print("it is hot outside ")
+    print("it is sunny")
+
+
+
+
