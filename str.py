@@ -1,2 +1,3 @@
 name = input(" enter your full name : ")
-len(name)
+result = len(name)
+print(result)
